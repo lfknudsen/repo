@@ -1,10 +1,12 @@
 # Repo
 
-Utility for conveniently creating repositories with multiple online hosts.
+Utility for conveniently creating and updating repositories with multiple online hosts.
 Currently, the supported hosts are:\
 [Codeberg](https://codeberg.org)\
 [GitLab](https://gitlab.com)\
 [GitHub](https://www.github.com)
+
+![Visibility command](example_vis.png)
 
 ## Dependencies
 Each host has their own CLI utility that you will need to download and add to
